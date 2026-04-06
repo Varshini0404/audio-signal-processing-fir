@@ -1,0 +1,39 @@
+# depslib dependency file v1.0
+1763686893 source:c:\users\yashw\documents\dsp_project\kiss_fft.c
+	"_kiss_fft_guts.h"
+
+1763686893 c:\users\yashw\documents\dsp_project\_kiss_fft_guts.h
+	"kiss_fft.h"
+	"kiss_fft_log.h"
+	<limits.h>
+	<stdint.h>
+	<alloca.h>
+
+1763686893 c:\users\yashw\documents\dsp_project\kiss_fft.h
+	<stdlib.h>
+	<stdio.h>
+	<math.h>
+	<string.h>
+	<xmmintrin.h>
+	<stdint.h>
+
+1763686893 c:\users\yashw\documents\dsp_project\kiss_fft_log.h
+
+1763688508 source:c:\users\yashw\documents\dsp_project\pro1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<math.h>
+	<portaudio.h>
+	"kiss_fft.h"
+
+1643371992 c:\msys64\mingw64\include\portaudio.h
+
+1763686893 c:\users\yashw\documents\dsp_project\pro1\kiss_fft.h
+	<stdlib.h>
+	<stdio.h>
+	<math.h>
+	<string.h>
+	<xmmintrin.h>
+	<stdint.h>
+
